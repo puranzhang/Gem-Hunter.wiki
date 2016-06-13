@@ -1,0 +1,1 @@
+This page is used to introduce attributes of a character.
