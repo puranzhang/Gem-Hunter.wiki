@@ -1,0 +1,1 @@
+This page shows all the skills in this RPG.
