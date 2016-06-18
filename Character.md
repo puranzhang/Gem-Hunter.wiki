@@ -13,7 +13,7 @@ Your mana. Casting different skills requires different amount of mana, and you c
 Level of the character.
 
 ###Exp:
-your current exp. EXP to level up in each level needed = 20*1.1^lvl+100.
+Your current exp. EXP to level up in each level needed = 20*1.1^lvl+100.
 
 ###Armor(Not applicable):
 The armor of your character. With higher armor you will take less damage by others' skills.
