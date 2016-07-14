@@ -1,1 +1,1 @@
-Damage taken (if hit) = ((skill damage + weapon damage)/2)*100/(100 + personal defence + armor defence)
+Damage taken (if hit) = ((skill damage + weapon damage)/2)*200/(200 + personal defence + armor defence)
