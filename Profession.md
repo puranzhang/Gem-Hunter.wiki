@@ -13,7 +13,7 @@ Initial attributes: Hp 185, Mp 55, Defence 3.
 Level up: Hp+18, Mp+5, Def+3.
 
 ## Fighter
-Fighters are the most dangerous ones in this game. They can do nearly lethal damage with only one punch, but they are usually not that powerful based on their very low weapon accuracy. They do high damage without mana, and do even higher damage with mana, but their little mana could be easily used up. By the way, their high Hp and defence also make them the most tanky ones in the game.
+Fighters are the most dangerous ones in this game. They can do nearly lethal damage with only one punch, but they are usually not that powerful based on their very low weapon accuracy. They do high damage without mana, and do even higher damage with powerful skills, but their mana could be easily used up. By the way, their high Hp and defence also make them the most tanky ones in the game.
 
 Initial attributes: Hp 220, Mp 40, Defence 8.
 Level up: Hp+23, Mp+2, Def+5.
